@@ -1,0 +1,8 @@
+level,bit_depth,delta,MSE,PSNR,delta_PSNR_dB,status
+128,7,2.0,0.4904,51.2264,,Optimal
+64,6,4.0,1.4977,46.3768,-4.8496,Optimal
+32,5,8.0,5.6739,40.5926,-5.7842,Optimal
+16,4,16.0,22.8832,34.5376,-6.0549,Layak (batas minimum)
+8,3,32.0,93.0129,28.4502,-6.0874,Tidak direkomendasikan
+4,2,64.0,373.2662,22.4287,-6.0215,Tidak direkomendasikan
+2,1,128.0,1450.1854,16.5446,-5.8841,Tidak direkomendasikan
